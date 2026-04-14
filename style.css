@@ -1,0 +1,6 @@
+body{margin:0;font-family:Segoe UI;background:#0b1220;color:white;}
+.header{display:flex;justify-content:space-between;padding:15px;background:linear-gradient(135deg,#0f172a,#2563eb);}
+#search{padding:10px;border-radius:20px;border:none;width:250px;}
+.container{display:flex;height:90vh;}
+#map{flex:3;}
+.sidebar{flex:1;background:#111827;padding:20px;overflow:auto;}
